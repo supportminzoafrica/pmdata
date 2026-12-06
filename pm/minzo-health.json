@@ -3811,6 +3811,10 @@
  "reports": [],
  "activity": [
   {
+   "ts": 1796563903206,
+   "text": "🔗 Team sharing turned on"
+  },
+  {
    "ts": 1796407482059,
    "text": "📋 Plan loaded from the Minzo documents (156 tasks)"
   }
