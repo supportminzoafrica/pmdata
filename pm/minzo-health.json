@@ -65,7 +65,7 @@
   "currentPhase": "mvp",
   "reportRepo": "r_pm",
   "smart": true,
-  "hideOnboarding": false,
+  "hideOnboarding": true,
   "autoDoneFromGitHub": true,
   "lastSync": null,
   "standup": "Friday 8–10 pm EAT (Monday time to be agreed)"
