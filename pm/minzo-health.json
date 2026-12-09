@@ -1225,7 +1225,7 @@
    "ws": "ws_dev",
    "owner": "m_fs1",
    "priority": "high",
-   "status": "todo",
+   "status": "done",
    "due": "2026-12-11",
    "dueManual": false,
    "week": 1,
@@ -1236,8 +1236,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1796841467567,
+   "doneAt": 1796841467567,
    "blockedAt": null
   },
   {
@@ -3810,6 +3810,14 @@
  "checkins": [],
  "reports": [],
  "activity": [
+  {
+   "ts": 1796841467567,
+   "text": "✨ Updated “Confirm the tech stack and how the AI service connects to the backend” (via Ask AI)"
+  },
+  {
+   "ts": 1796841467567,
+   "text": "✅ “Confirm the tech stack and how the AI service connects to the backend” → Done (via Ask AI)"
+  },
   {
    "ts": 1796708324509,
    "text": "🗓 Start date set to Wed, Dec 9, 2026 — 128 task dates updated"
