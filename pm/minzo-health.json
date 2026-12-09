@@ -238,7 +238,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "high",
-   "status": "todo",
+   "status": "doing",
    "due": "2026-12-11",
    "dueManual": false,
    "week": 1,
@@ -249,9 +249,10 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
+   "updated": 1796842914572,
    "doneAt": null,
-   "blockedAt": null
+   "blockedAt": null,
+   "col": "doing"
   },
   {
    "id": "t_5kwrklon",
@@ -3810,6 +3811,10 @@
  "checkins": [],
  "reports": [],
  "activity": [
+  {
+   "ts": 1796842914572,
+   "text": "▶️ “Confirm MVP requirements with Minzo leadership” → In progress"
+  },
   {
    "ts": 1796841467567,
    "text": "✨ Updated “Confirm the tech stack and how the AI service connects to the backend” (via Ask AI)"
