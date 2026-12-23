@@ -260,7 +260,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "med",
-   "status": "todo",
+   "status": "done",
    "due": "2026-12-11",
    "dueManual": false,
    "week": 1,
@@ -271,8 +271,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1798046566355,
+   "doneAt": 1798046566355,
    "blockedAt": null
   },
   {
@@ -281,7 +281,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "med",
-   "status": "todo",
+   "status": "done",
    "due": "2026-12-11",
    "dueManual": false,
    "week": 1,
@@ -292,8 +292,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1798046567263,
+   "doneAt": 1798046567263,
    "blockedAt": null
   },
   {
@@ -302,7 +302,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "med",
-   "status": "todo",
+   "status": "done",
    "due": "2026-12-11",
    "dueManual": false,
    "week": 1,
@@ -313,8 +313,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1798046568844,
+   "doneAt": 1798046568844,
    "blockedAt": null
   },
   {
@@ -323,7 +323,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "high",
-   "status": "todo",
+   "status": "done",
    "due": "2026-12-18",
    "dueManual": false,
    "week": 2,
@@ -334,8 +334,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1798046569624,
+   "doneAt": 1798046569624,
    "blockedAt": null
   },
   {
@@ -344,7 +344,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "med",
-   "status": "todo",
+   "status": "done",
    "due": "2026-12-18",
    "dueManual": false,
    "week": 2,
@@ -355,8 +355,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1798046572466,
+   "doneAt": 1798046572466,
    "blockedAt": null
   },
   {
@@ -3823,6 +3823,26 @@
   }
  ],
  "activity": [
+  {
+   "ts": 1798046572466,
+   "text": "✅ “Confirm success-measure targets with Minzo (§2)” → Done"
+  },
+  {
+   "ts": 1798046569624,
+   "text": "✅ “Get answers to the open questions (§16)” → Done"
+  },
+  {
+   "ts": 1798046568844,
+   "text": "✅ “Set up the task board and link the repositories” → Done"
+  },
+  {
+   "ts": 1798046567263,
+   "text": "✅ “Set up tool accounts (GitHub, Figma, Google Workspace, WhatsApp group)” → Done"
+  },
+  {
+   "ts": 1798046566355,
+   "text": "✅ “Agree the stand-up schedule (Friday 8–10 pm EAT; Monday time by poll)” → Done"
+  },
   {
    "ts": 1798046559694,
    "text": "✅ “Confirm MVP requirements with Minzo leadership” → Done"
