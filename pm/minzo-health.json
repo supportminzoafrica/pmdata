@@ -238,7 +238,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "high",
-   "status": "doing",
+   "status": "done",
    "due": "2026-12-11",
    "dueManual": false,
    "week": 1,
@@ -249,8 +249,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796842914572,
-   "doneAt": null,
+   "updated": 1798046559694,
+   "doneAt": 1798046559694,
    "blockedAt": null,
    "col": "doing"
   },
@@ -3823,6 +3823,10 @@
   }
  ],
  "activity": [
+  {
+   "ts": 1798046559694,
+   "text": "✅ “Confirm MVP requirements with Minzo leadership” → Done"
+  },
   {
    "ts": 1798046507134,
    "text": "⚡ Weekly status report generated automatically"
