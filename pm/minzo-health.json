@@ -407,7 +407,7 @@
    "ws": "ws_plan",
    "owner": "m_pm",
    "priority": "med",
-   "status": "todo",
+   "status": "done",
    "due": "2027-02-05",
    "dueManual": false,
    "week": 9,
@@ -418,8 +418,8 @@
    "gh": "",
    "ghState": null,
    "created": 1796407482059,
-   "updated": 1796407482059,
-   "doneAt": null,
+   "updated": 1798046577207,
+   "doneAt": 1798046577207,
    "blockedAt": null
   },
   {
@@ -3823,6 +3823,10 @@
   }
  ],
  "activity": [
+  {
+   "ts": 1798046577207,
+   "text": "✅ “Keep the risk log up to date” → Done"
+  },
   {
    "ts": 1798046572466,
    "text": "✅ “Confirm success-measure targets with Minzo (§2)” → Done"
